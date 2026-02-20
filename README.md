@@ -1,1 +1,0 @@
-# DaVinci-Resolve-21
